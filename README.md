@@ -1,4 +1,7 @@
 <img width="960" height="480" alt="cmd_azVWqBsyaW" src="https://github.com/user-attachments/assets/33b6d49a-677f-4d3f-8b61-597aad22b1d8" />
+<img width="1536" height="384" alt="image" src="https://github.com/user-attachments/assets/d02ca2b1-74a9-4f8e-8c7c-76e1633d8ebb" />
+<img width="1622" height="928" alt="Noesis_NHOmCIXuRq" src="https://github.com/user-attachments/assets/b142d81c-d577-4413-9250-daa1216b3098" />
+
 
 
 # wa2tool: Wild Arms 2 (PS1) dumper, rebuilder and previewer
